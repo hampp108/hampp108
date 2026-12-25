@@ -28,6 +28,8 @@
 
 <p align="center"><em>A little purple snake exploring my GitHub journey ✨</em></p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/hampp108/hampp108/output/galaxy-stats.svg" alt="Public contributions, commits, and pull requests over the last 365 days" width="100%" /></p>
+
 <p align="center"><img src="https://raw.githubusercontent.com/hampp108/hampp108/output/snake.svg" alt="Animated purple snake moving through my GitHub contributions" width="100%" /></p>
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
