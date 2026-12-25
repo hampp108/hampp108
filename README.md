@@ -2,41 +2,97 @@
   <img src="./midnight-galaxy-enhanced.svg" alt="Seemakurthi Koushitha — welcome to my universe" width="100%" />
 </p>
 
+<p align="center"><strong>✧ &nbsp; CURIOSITY &nbsp; · &nbsp; CREATIVITY &nbsp; · &nbsp; CODE &nbsp; ✧</strong></p>
+
 <p align="center">
-  ✦ &nbsp; Curious mind &nbsp; · &nbsp; Creative ideas &nbsp; · &nbsp; A little bit of stardust &nbsp; ✦
+  <a href="https://hampp108.github.io/My_Portfolio/">✦ Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/koushitha-seemakurthi-114b52427/">☾ LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/hampp108?tab=repositories">✧ Explore my repositories</a>
 </p>
+
+<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">🌙 &nbsp; Hello, universe!</h2>
 
 <p align="center">
-  I'm <strong>Seemakurthi Koushitha</strong> — exploring ideas at the intersection of<br />
-  AI, technology, and creative experiences. I love turning a spark of an idea<br />
-  into something people can explore. ✨
+  I'm <strong>Seemakurthi Koushitha</strong> — a curious creator exploring the space<br />
+  where <strong>AI, thoughtful design, and web development</strong> meet.<br />
+  I enjoy imagining new possibilities, building with people, and bringing ideas to life. ✨
 </p>
 
-<p align="center">✧ ━━━━━━━━━━━━ &nbsp; ☾ &nbsp; ━━━━━━━━━━━━ ✧</p>
+<p align="center"><em>Dream a little bigger. Build something meaningful.</em></p>
 
-### 🪐 &nbsp; A few projects in my orbit
+<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
 
-🌌 **[Branchly](https://github.com/hampp108/BRANCHLY)**  
-An interactive experience that explores choices, possibilities, and different paths. Built with a team; I worked on AI and logic.
+<h2 align="center">🪐 &nbsp; Projects in my orbit</h2>
 
-🚀 **[CampusOrbit](https://github.com/hampp108/campusorbit)**  
-A team hackathon project exploring how AI can make campus life more organized and connected.
+<p align="center"><em>A little collection of ideas, experiments, and team-built worlds.</em></p>
 
-🎨 **[My Portfolio](https://github.com/hampp108/My_Portfolio)**  
-A personal website built with HTML and CSS.
+### ✨ [LIVORA](https://github.com/hampp108/Livora) · Featured project
 
-<p align="center">✧ ━━━━━━━━━━━━ &nbsp; ☾ &nbsp; ━━━━━━━━━━━━ ✧</p>
+An immersive interior design experience for exploring rooms, styles, and 3D visualisations. A creative team project that brings design and technology together.
 
-### ✨ &nbsp; Things I like to explore
+`React` &nbsp; `TypeScript` &nbsp; `Three.js` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/Livora)
 
-`Artificial intelligence` &nbsp; `Creative experiences` &nbsp; `Web development` &nbsp; `Building together`
+### 🚀 [CampusOrbit](https://github.com/hampp108/campusorbit)
 
-<br />
+A team hackathon prototype exploring an AI-powered campus companion for academic information and student life.
+
+`AI` &nbsp; `Web app` &nbsp; `Hackathon` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/campusorbit)
+
+### 🌲 [TrailNote](https://github.com/hampp108/TrailNote)
+
+An offline-first bird-song exploration app with a field journal, designed for the moments we spend outdoors.
+
+`React` &nbsp; `TypeScript` &nbsp; `PWA` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/TrailNote)
+
+### 🌱 [Branchly](https://github.com/hampp108/BRANCHLY)
+
+A learning platform designed to help newcomers explore repositories and find their way into open source.
+
+`React` &nbsp; `TypeScript` &nbsp; `Open source` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/BRANCHLY)
+
+### ⚔️ [Debug Quest](https://github.com/hampp108/debugapp)
+
+A coding adventure that turns debugging practice into quests, skill trees, and boss battles.
+
+`React` &nbsp; `TypeScript` &nbsp; `Learning` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/debugapp)
+
+### 💜 [SwasthyaSakhi](https://github.com/hampp108/swasthyasakhi)
+
+A healthcare prototype exploring voice-assisted visit notes and follow-ups for community health workers, using demonstration data.
+
+`React` &nbsp; `TypeScript` &nbsp; `Voice` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/swasthyasakhi)
+
+### 🎮 [Christmas Multiverse](https://github.com/hampp108/christmas-multiverse)
+
+A festive browser arcade game with guardian powers, snowmen, and boss battles.
+
+`HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/christmas-multiverse)
+
+<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">🌌 &nbsp; Beyond my orbit</h2>
 
 <p align="center">
-  <a href="https://github.com/hampp108">🌙 Find me on GitHub</a>
+  I also enjoy learning in the open and contributing to community projects.<br />
+  One highlight: a <a href="https://github.com/pranshu05/pgQuant/pull/75">merged pgQuant contribution</a> adding PostgreSQL 18 support.
 </p>
 
-<p align="center"><sub>Made with curiosity, creativity, and a little cosmic magic ✨</sub></p>
+<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">💫 &nbsp; My creative toolkit</h2>
+
+<p align="center">
+  <code>TypeScript</code> &nbsp; <code>JavaScript</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code><br /><br />
+  <code>React</code> &nbsp; <code>Three.js</code> &nbsp; <code>Python</code> &nbsp; <code>Git &amp; GitHub</code>
+</p>
+
+<p align="center"><em>Always exploring, always learning. ✨</em></p>
+
+<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
+
+<p align="center">
+  🌙 &nbsp; Thanks for visiting my little corner of the universe &nbsp; 🌙<br />
+  <sub>Made with curiosity, creativity, and a little cosmic magic.</sub>
+</p>
