@@ -24,6 +24,14 @@
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
+<h2 align="center">🐍 &nbsp; My contribution universe</h2>
+
+<p align="center"><em>A little purple snake exploring my GitHub journey ✨</em></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/hampp108/hampp108/output/snake.svg" alt="Animated purple snake moving through my GitHub contributions" width="100%" /></p>
+
+<p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
+
 <h2 align="center"><img src="./galaxy-projects.svg" alt="Projects in my orbit" width="100%" /></h2>
 
 <p align="center"><em>A little collection of ideas, experiments, and team-built worlds.</em></p>
