@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./galaxy-banner.svg" alt="Seemakurthi Koushitha — welcome to my universe" width="100%" />
+  <img src="./midnight-galaxy-enhanced.svg" alt="Seemakurthi Koushitha — welcome to my universe" width="100%" />
 </p>
 
 <p align="center">
