@@ -2,12 +2,12 @@
   <img src="./midnight-galaxy-enhanced.svg" alt="Seemakurthi Koushitha — welcome to my universe" width="100%" />
 </p>
 
-<p align="center"><strong>✧ &nbsp; CURIOSITY &nbsp; · &nbsp; CREATIVITY &nbsp; · &nbsp; CODE &nbsp; ✧</strong></p>
+<p align="center"><strong>AI · Web development · Design</strong></p>
 
 <p align="center">
-  <a href="https://hampp108.github.io/My_Portfolio/">✦ Portfolio</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/koushitha-seemakurthi-114b52427/">☾ LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/hampp108?tab=repositories">✧ Explore my repositories</a>
+  <a href="https://hampp108.github.io/My_Portfolio/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/koushitha-seemakurthi-114b52427/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/hampp108?tab=repositories">Repositories</a>
 </p>
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
@@ -15,18 +15,15 @@
 <h2 align="center"><img src="./galaxy-hello.svg" alt="Hello, universe!" width="100%" /></h2>
 
 <p align="center">
-  I'm <strong>Seemakurthi Koushitha</strong> — a curious creator exploring the space<br />
-  where <strong>AI, thoughtful design, and web development</strong> meet.<br />
-  I enjoy imagining new possibilities, building with people, and bringing ideas to life. ✨
+  Hi, I'm <strong>Seemakurthi Koushitha</strong>.<br />
+  I enjoy building web projects, exploring AI, and collaborating with others.
 </p>
-
-<p align="center"><em>Dream a little bigger. Build something meaningful.</em></p>
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
-<h2 align="center">🐍 &nbsp; My contribution universe</h2>
+<h2 align="center">GitHub activity</h2>
 
-<p align="center"><em>A little purple snake exploring my GitHub journey ✨</em></p>
+<p align="center">My contributions over the past year.</p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/hampp108/hampp108/output/galaxy-stats.svg" alt="Public contributions, commits, and pull requests over the last 365 days" width="100%" /></p>
 
@@ -36,11 +33,11 @@
 
 <h2 align="center"><img src="./galaxy-projects.svg" alt="Projects in my orbit" width="100%" /></h2>
 
-<p align="center"><em>A little collection of ideas, experiments, and team-built worlds.</em></p>
+<p align="center">Some projects I’ve worked on, individually and with teams.</p>
 
 <h3><a href="https://github.com/hampp108/Livora"><img src="./galaxy-cards/moon-livora.svg" alt="LIVORA — 3D interior design" width="100%" /></a></h3>
 
-An immersive interior design experience for exploring rooms, styles, and 3D visualisations. A creative team project that brings design and technology together.
+A team project for exploring room layouts, styles, and furniture in 3D.
 
 `React` &nbsp; `TypeScript` &nbsp; `Three.js` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/Livora)
 
@@ -52,7 +49,7 @@ A team hackathon prototype exploring an AI-powered campus companion for academic
 
 <h3><a href="https://github.com/hampp108/TrailNote"><img src="./galaxy-cards/moon-trailnote.svg" alt="TrailNote — bird-song exploration and field journal" width="100%" /></a></h3>
 
-An offline-first bird-song exploration app with a field journal, designed for the moments we spend outdoors.
+An offline-first app for exploring bird songs and keeping a field journal.
 
 `React` &nbsp; `TypeScript` &nbsp; `PWA` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/TrailNote)
 
@@ -85,8 +82,7 @@ A festive browser arcade game with guardian powers, snowmen, and boss battles.
 <h2 align="center"><img src="./galaxy-beyond.svg" alt="Beyond my orbit" width="100%" /></h2>
 
 <p align="center">
-  I also enjoy learning in the open and contributing to community projects.<br />
-  One highlight: a <a href="https://github.com/pranshu05/pgQuant/pull/75">merged pgQuant contribution</a> adding PostgreSQL 18 support.
+  I also contribute to open-source projects, including a <a href="https://github.com/pranshu05/pgQuant/pull/75">merged pgQuant contribution</a> adding PostgreSQL 18 support.
 </p>
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
@@ -98,11 +94,6 @@ A festive browser arcade game with guardian powers, snowmen, and boss battles.
   <code>React</code> &nbsp; <code>Three.js</code> &nbsp; <code>Python</code> &nbsp; <code>Git &amp; GitHub</code>
 </p>
 
-<p align="center"><em>Always exploring, always learning. ✨</em></p>
-
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
-<p align="center">
-  🌙 &nbsp; Thanks for visiting my little corner of the universe &nbsp; 🌙<br />
-  <sub>Made with curiosity, creativity, and a little cosmic magic.</sub>
-</p>
+<p align="center">Thanks for stopping by.</p>
