@@ -14,11 +14,18 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=#f0a6ff&color_dots=#21183d,#4c2a85,#7442c8,#a371f7,#d8b4fe
+
+      - name: Generate galaxy stats
+        run: python3 scripts/galaxy_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
