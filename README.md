@@ -28,43 +28,43 @@
 
 <p align="center"><em>A little collection of ideas, experiments, and team-built worlds.</em></p>
 
-### ✨ [LIVORA](https://github.com/hampp108/Livora) · Featured project
+<h3><a href="https://github.com/hampp108/Livora"><img src="./galaxy-cards/project-livora.svg" alt="LIVORA — 3D interior design" width="100%" /></a></h3>
 
 An immersive interior design experience for exploring rooms, styles, and 3D visualisations. A creative team project that brings design and technology together.
 
 `React` &nbsp; `TypeScript` &nbsp; `Three.js` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/Livora)
 
-### 🚀 [CampusOrbit](https://github.com/hampp108/campusorbit)
+<h3><a href="https://github.com/hampp108/campusorbit"><img src="./galaxy-cards/project-campusorbit.svg" alt="CampusOrbit — AI-powered campus companion" width="100%" /></a></h3>
 
 A team hackathon prototype exploring an AI-powered campus companion for academic information and student life.
 
 `AI` &nbsp; `Web app` &nbsp; `Hackathon` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/campusorbit)
 
-### 🌲 [TrailNote](https://github.com/hampp108/TrailNote)
+<h3><a href="https://github.com/hampp108/TrailNote"><img src="./galaxy-cards/project-trailnote.svg" alt="TrailNote — bird-song exploration and field journal" width="100%" /></a></h3>
 
 An offline-first bird-song exploration app with a field journal, designed for the moments we spend outdoors.
 
 `React` &nbsp; `TypeScript` &nbsp; `PWA` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/TrailNote)
 
-### 🌱 [Branchly](https://github.com/hampp108/BRANCHLY)
+<h3><a href="https://github.com/hampp108/BRANCHLY"><img src="./galaxy-cards/project-branchly.svg" alt="Branchly — open-source learning platform" width="100%" /></a></h3>
 
 A learning platform designed to help newcomers explore repositories and find their way into open source.
 
 `React` &nbsp; `TypeScript` &nbsp; `Open source` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/BRANCHLY)
 
-### ⚔️ [Debug Quest](https://github.com/hampp108/debugapp)
+<h3><a href="https://github.com/hampp108/debugapp"><img src="./galaxy-cards/project-debugquest.svg" alt="Debug Quest — coding adventure" width="100%" /></a></h3>
 
 A coding adventure that turns debugging practice into quests, skill trees, and boss battles.
 
 `React` &nbsp; `TypeScript` &nbsp; `Learning` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/debugapp)
 
-### 💜 [SwasthyaSakhi](https://github.com/hampp108/swasthyasakhi)
+<h3><a href="https://github.com/hampp108/swasthyasakhi"><img src="./galaxy-cards/project-swasthyasakhi.svg" alt="SwasthyaSakhi — community healthcare prototype" width="100%" /></a></h3>
 
 A healthcare prototype exploring voice-assisted visit notes and follow-ups for community health workers, using demonstration data.
 
 `React` &nbsp; `TypeScript` &nbsp; `Voice` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/swasthyasakhi)
 
-### 🎮 [Christmas Multiverse](https://github.com/hampp108/christmas-multiverse)
+<h3><a href="https://github.com/hampp108/christmas-multiverse"><img src="./galaxy-cards/project-christmas.svg" alt="Christmas Multiverse — festive browser arcade" width="100%" /></a></h3>
 
 A festive browser arcade game with guardian powers, snowmen, and boss battles.
 
