@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Starry divider">
+<defs><linearGradient id="line"><stop stop-color="#9b7cff" stop-opacity="0"/><stop offset=".5" stop-color="#d9b6ff" stop-opacity=".85"/><stop offset="1" stop-color="#9b7cff" stop-opacity="0"/></linearGradient></defs>
+<path d="M40 18h510m100 0h510" fill="none" stroke="url(#line)" stroke-width="2"/>
+<circle cx="570" cy="18" r="2" fill="#f7c9ea"/><path d="M600 3 Q602 15 614 18 Q602 21 600 33 Q598 21 586 18 Q598 15 600 3Z" fill="#e6cbff"/><circle cx="630" cy="18" r="2" fill="#a1e4e7"/>
+</svg>
