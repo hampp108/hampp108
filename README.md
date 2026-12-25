@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://hampp108.github.io/My_Portfolio/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://github.com/search?q=is%3Apr+author%3Ahampp108+-user%3Ahampp108&amp;type=pullrequests">Pull requests</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/koushitha-seemakurthi-114b52427/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://github.com/hampp108?tab=repositories">Repositories</a>
 </p>
@@ -28,6 +29,29 @@
 <p align="center"><img src="https://raw.githubusercontent.com/hampp108/hampp108/output/galaxy-stats.svg" alt="Public contributions, commits, and pull requests over the last 365 days" width="100%" /></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/hampp108/hampp108/output/snake.svg" alt="Animated purple snake moving through my GitHub contributions" width="100%" /></p>
+
+<p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
+
+<h2 align="center"><img src="./galaxy-beyond.svg" alt="Beyond my orbit" width="100%" /></h2>
+
+### Open-source contributions
+
+Some of my contributions to other projects, including fixes, regression tests, and new features.
+
+| Project | Contribution | Status |
+| :--- | :--- | :--- |
+| **pgQuant** | [#75](https://github.com/pranshu05/pgQuant/pull/75) · PostgreSQL 18 support and pgrx upgrade | Merged |
+| **pgQuant** | [#100](https://github.com/pranshu05/pgQuant/pull/100) · Fix rolling volatility precision | Merged |
+| **pgQuant** | [#91](https://github.com/pranshu05/pgQuant/pull/91) · Support numeric domain columns | Merged |
+| **pgQuant** | [#89](https://github.com/pranshu05/pgQuant/pull/89) · Validate GARCH estimator inputs | Merged |
+| **pgQuant** | [#85](https://github.com/pranshu05/pgQuant/pull/85) · Validate volatility inputs | Merged |
+| **pgQuant** | [#84](https://github.com/pranshu05/pgQuant/pull/84) · Validate risk decomposition inputs | Merged |
+| **Apogee** | [#878](https://github.com/darshi1337/apogee/pull/878) · Local OCR for images and scanned PDFs | Open |
+| **Apogee** | [#922](https://github.com/darshi1337/apogee/pull/922) · Consent-based transcription fallback | Open |
+| **AI-dev-assistant** | [#1916](https://github.com/imDarshanGK/AI-dev-assistant/pull/1916) · Cache service regression tests | Open |
+| **TRUSTVAULT** | [#1](https://github.com/veryVanshika801/trust-vault-track4/pull/1) · Dashboard description metadata | Merged |
+
+<sub>Statuses may change. [View my latest pull requests](https://github.com/search?q=is%3Apr+author%3Ahampp108+-user%3Ahampp108&amp;type=pullrequests).</sub>
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
@@ -79,20 +103,14 @@ A festive browser arcade game with guardian powers, snowmen, and boss battles.
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
-<h2 align="center"><img src="./galaxy-beyond.svg" alt="Beyond my orbit" width="100%" /></h2>
-
-<p align="center">
-  I also contribute to open-source projects, including a <a href="https://github.com/pranshu05/pgQuant/pull/75">merged pgQuant contribution</a> adding PostgreSQL 18 support.
-</p>
-
-<p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
-
 <h2 align="center"><img src="./galaxy-toolkit.svg" alt="My creative toolkit" width="100%" /></h2>
 
-<p align="center">
-  <code>TypeScript</code> &nbsp; <code>JavaScript</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code><br /><br />
-  <code>React</code> &nbsp; <code>Three.js</code> &nbsp; <code>Python</code> &nbsp; <code>Git &amp; GitHub</code>
-</p>
+| Area | Technologies and tools |
+| :--- | :--- |
+| **Languages** | TypeScript · JavaScript · Python · HTML · CSS |
+| **Frontend** | React · Three.js |
+| **Development** | Git · GitHub |
+| **Open-source work** | PostgreSQL · Rust · regression testing |
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
