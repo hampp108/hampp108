@@ -10,9 +10,9 @@
   <a href="https://github.com/hampp108?tab=repositories">✧ Explore my repositories</a>
 </p>
 
-<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
-<h2 align="center">🌙 &nbsp; Hello, universe!</h2>
+<h2 align="center"><img src="./galaxy-hello.svg" alt="Hello, universe!" width="100%" /></h2>
 
 <p align="center">
   I'm <strong>Seemakurthi Koushitha</strong> — a curious creator exploring the space<br />
@@ -22,9 +22,9 @@
 
 <p align="center"><em>Dream a little bigger. Build something meaningful.</em></p>
 
-<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
-<h2 align="center">🪐 &nbsp; Projects in my orbit</h2>
+<h2 align="center"><img src="./galaxy-projects.svg" alt="Projects in my orbit" width="100%" /></h2>
 
 <p align="center"><em>A little collection of ideas, experiments, and team-built worlds.</em></p>
 
@@ -70,18 +70,18 @@ A festive browser arcade game with guardian powers, snowmen, and boss battles.
 
 `HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; · &nbsp; [Explore the project →](https://github.com/hampp108/christmas-multiverse)
 
-<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
-<h2 align="center">🌌 &nbsp; Beyond my orbit</h2>
+<h2 align="center"><img src="./galaxy-beyond.svg" alt="Beyond my orbit" width="100%" /></h2>
 
 <p align="center">
   I also enjoy learning in the open and contributing to community projects.<br />
   One highlight: a <a href="https://github.com/pranshu05/pgQuant/pull/75">merged pgQuant contribution</a> adding PostgreSQL 18 support.
 </p>
 
-<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
-<h2 align="center">💫 &nbsp; My creative toolkit</h2>
+<h2 align="center"><img src="./galaxy-toolkit.svg" alt="My creative toolkit" width="100%" /></h2>
 
 <p align="center">
   <code>TypeScript</code> &nbsp; <code>JavaScript</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code><br /><br />
@@ -90,7 +90,7 @@ A festive browser arcade game with guardian powers, snowmen, and boss battles.
 
 <p align="center"><em>Always exploring, always learning. ✨</em></p>
 
-<p align="center"><img src="./profile-nebula-divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
 <p align="center">
   🌙 &nbsp; Thanks for visiting my little corner of the universe &nbsp; 🌙<br />
