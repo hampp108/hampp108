@@ -8,7 +8,10 @@
   <a href="https://hampp108.github.io/My_Portfolio/">Portfolio</a> &nbsp; · &nbsp;
   <a href="https://github.com/search?q=is%3Apr+author%3Ahampp108&amp;type=pullrequests">Pull requests</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/koushitha-seemakurthi-114b52427/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/hampp108?tab=repositories">Repositories</a>
+  <a href="https://github.com/hampp108?tab=repositories">Repositories</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/0aUCILCNkJ/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="https://codeforces.com/profile/Koushitha_07734">Codeforces</a> &nbsp; · &nbsp;
+  <a href="https://www.codechef.com/users/team_rained_71">CodeChef</a>
 </p>
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
