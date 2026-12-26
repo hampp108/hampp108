@@ -43,11 +43,12 @@ My public pull requests across open-source projects and my own repositories.
 
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
+| **ChurchCRM** | [#14399](https://github.com/ChurchCRM/CRM/pull/14399) · Windows path normalization test fixture | Merged |
 | **Apogee** | [#922](https://github.com/darshi1337/apogee/pull/922) · Consent-based cloud transcription | Open |
 | **pair-project** | [#1](https://github.com/hampp108/pair-project/pull/1) · Collaboration guide | Merged |
 | **hampppp_demo_repo** | [#3](https://github.com/hampp108/hampppp_demo_repo/pull/3) · README update | Merged |
 | **AI-dev-assistant** | [#1916](https://github.com/imDarshanGK/AI-dev-assistant/pull/1916) · Cache service regression tests | Open |
-| **Apogee** | [#878](https://github.com/darshi1337/apogee/pull/878) · Local OCR for images and scanned PDFs | Open |
+| **Apogee** | [#878](https://github.com/darshi1337/apogee/pull/878) · Local OCR for images and scanned PDFs | Merged |
 | **pgQuant** | [#100](https://github.com/pranshu05/pgQuant/pull/100) · Fix rolling volatility precision | Merged |
 | **pgQuant** | [#91](https://github.com/pranshu05/pgQuant/pull/91) · Support numeric domain columns | Merged |
 | **pgQuant** | [#89](https://github.com/pranshu05/pgQuant/pull/89) · Validate GARCH estimator inputs | Merged |
@@ -57,13 +58,13 @@ My public pull requests across open-source projects and my own repositories.
 | **omna-plugin** | [#217](https://github.com/gaurjin/omna-plugin/pull/217) · Cursor setup guide | Closed |
 | **TRUSTVAULT** | [#1](https://github.com/veryVanshika801/trust-vault-track4/pull/1) · Dashboard description metadata | Merged |
 
-<sub>Public PRs and statuses checked on 25 December 2026. [View current pull requests](https://github.com/search?q=is%3Apr+author%3Ahampp108&amp;type=pullrequests).</sub>
+<sub>Public PRs and statuses checked on 26 December 2026. [View current pull requests](https://github.com/search?q=is%3Apr+author%3Ahampp108&amp;type=pullrequests).</sub>
 
 ### Contribution highlights
 
 - **PostgreSQL and Rust:** compatibility work, input validation, and regression tests for pgQuant.
-- **Browser tools:** proposed local OCR and consent-based transcription in Apogee.
-- **Testing and documentation:** cache regression tests and setup guides.
+- **Browser tools:** local OCR and a proposed consent-based transcription fallback in Apogee.
+- **Testing and documentation:** cache regression tests, Windows path normalization, and setup guides.
 
 <p align="center"><img src="./galaxy-stars.svg" width="100%" alt="" /></p>
 
