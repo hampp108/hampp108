@@ -43,6 +43,8 @@ My public pull requests across open-source projects and my own repositories.
 
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
+| **pgQuant** | [#140](https://github.com/pranshu05/pgQuant/pull/140) · Rust formatting and Clippy CI checks | Open |
+| **pgQuant** | [#136](https://github.com/pranshu05/pgQuant/pull/136) · Fix out-of-sample VaR backtest example | Merged |
 | **ChurchCRM** | [#14399](https://github.com/ChurchCRM/CRM/pull/14399) · Windows path normalization test fixture | Merged |
 | **Apogee** | [#922](https://github.com/darshi1337/apogee/pull/922) · Consent-based cloud transcription | Open |
 | **pair-project** | [#1](https://github.com/hampp108/pair-project/pull/1) · Collaboration guide | Merged |
@@ -62,7 +64,7 @@ My public pull requests across open-source projects and my own repositories.
 
 ### Contribution highlights
 
-- **PostgreSQL and Rust:** compatibility work, input validation, and regression tests for pgQuant.
+- **PostgreSQL and Rust:** compatibility work, regression tests, CI checks, and documentation for pgQuant.
 - **Browser tools:** local OCR and a proposed consent-based transcription fallback in Apogee.
 - **Testing and documentation:** cache regression tests, Windows path normalization, and setup guides.
 
